@@ -1,0 +1,124 @@
+[
+  
+  {
+    "questionNo": "Q1",
+    "question": "What are elephants the largest of?",
+    "options": ["Sea animals", "Land animals", "Flying animals"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which body part helps elephants pick up food?",
+    "options": ["Their ears", "Their legs", "Their trunks"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Why do elephants spray water on themselves?",
+    "options": ["To clean other animals", "To stay cool", "To make mud houses"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Where can elephants be found?",
+    "options": ["Africa and Asia", "Europe and Australia", "North America"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "What kind of eaters are elephants?",
+    "options": ["Meat-eaters", "Plant-eaters", "Insect-eaters"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Why do elephants eat a lot of food?",
+    "options": ["Because they are small", "Because they are very big", "Because they are always hungry"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "What is a group of elephants called?",
+    "options": ["A pack", "A herd", "A flock"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "How do elephants communicate with one another?",
+    "options": ["By singing loudly", "By waving their ears", "By using low rumbling sounds"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "How are elephants described in the passage?",
+    "options": ["Slow and big", "Small and quiet", "Intelligent with good memories"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Which continent is mentioned in the passage?",
+    "options": ["Africa", "Antarctica", "South America"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "What is non-fiction writing?",
+    "options": ["Writing that is made up", "Writing that gives true and real information", "Writing that tells fairy tales"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which of the following is an example of non-fiction?",
+    "options": ["A story about a flying dragon", "A tale about a talking tree", "A book about planets in space"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "What do non-fiction texts include?",
+    "options": ["Magic spells", "True facts", "Fairy godmothers"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which of these topics is most likely non-fiction?",
+    "options": ["The life cycle of a butterfly", "A magical forest", "A superhero adventure"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "What does the introduction of a non-fiction text do?",
+    "options": ["Introduces the topic", "Solves a problem", "Tells a made-up story"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "What is often included at the end of a non-fiction text?",
+    "options": ["A moral lesson", "A summary or final fact", "A made-up story"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Which of these is a feature of non-fiction writing?",
+    "options": ["Talking animals", "Imaginary places", "Real photographs or diagrams"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Why is correct vocabulary important in non-fiction?",
+    "options": ["To entertain readers", "To give clear and accurate information", "To make the story creative"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "What type of language is used in non-fiction?",
+    "options": ["Factual and clear", "Silly and imaginary", "Rhyming and poetic"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Which of these would you find in non-fiction?",
+    "options": ["Scientific explanations", "A magic wand", "A talking dragon"],
+    "correct": 0
+  }
+
+]
